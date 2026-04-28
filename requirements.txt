@@ -2,4 +2,3 @@
 # Full notebook functionality (STAC connection file) requires ArcGIS Pro >= 3.7.0.
 # GeoCatalog authentication and ACS file creation work with earlier ArcGIS Pro versions.
 azure-identity
-requests
