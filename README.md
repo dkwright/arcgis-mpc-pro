@@ -27,7 +27,7 @@ The notebook [`notebooks/manage-mpc-pro-connections.ipynb`](notebooks/manage-mpc
 Install the additional dependencies into your cloned ArcGIS Pro environment using `conda`, which handles ArcGIS-specific dependency constraints better than pip:
 
 ```bash
-conda install -c conda-forge azure-identity requests
+conda install -c conda-forge azure-identity
 ```
 
 If a package is not available on `conda-forge`, fall back to pip:
